@@ -1,4 +1,5 @@
-alert("Boas vindas");
+function jogar() {
+    alert("Boas vindas");
 
 let nomeJogador = prompt("Digite seu nome");
 
@@ -6,9 +7,8 @@ let querJogar = confirm("Deseja jogar?");
 
 if (querJogar) {
 
-    desejarBoasorte(nomeJogador);
-
-    const numeroSecreto = 7;
+    desejarBoaSorte(nomeJogador);
+    const numeroSecreto = gerarNumeroSecreto(1000);
     let acertou = false;
 
     while (acertou === false) {
@@ -16,7 +16,8 @@ if (querJogar) {
         numeroDigitado = Number(numeroDigitado);
         acertou = checarNumero(numeroDigitado, numeroSecreto);
     }
-
 } else {
     alert("Que pena! Até a próxima");
+}
+
 }
